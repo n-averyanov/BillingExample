@@ -1,0 +1,2 @@
+* Billing Example 
+A really old legacy example of in-app payments implementation in the android app 
